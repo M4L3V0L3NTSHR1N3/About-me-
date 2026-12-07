@@ -1,3 +1,3 @@
 # About-me-
 Basic,etc.
-https://rentry.co/M4L3V0L3NTSHR1N3
+https://rentry.co/M4L3V0L3NT_SHR1N3
